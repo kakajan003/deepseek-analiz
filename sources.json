@@ -1,0 +1,44 @@
+{
+  "note": "Sources are tried in order. First working source wins for the run.",
+  "coins": {
+    "BTC": {"candles": [
+      {"source": "okx",         "symbol": "BTC-USDT"},
+      {"source": "kraken",      "symbol": "XBTUSD"},
+      {"source": "coinbase",    "symbol": "BTC-USD"},
+      {"source": "hyperliquid", "symbol": "BTC"}
+    ]},
+    "ETH": {"candles": [
+      {"source": "okx",         "symbol": "ETH-USDT"},
+      {"source": "kraken",      "symbol": "ETHUSD"},
+      {"source": "coinbase",    "symbol": "ETH-USD"},
+      {"source": "hyperliquid", "symbol": "ETH"}
+    ]},
+    "SOL": {"candles": [
+      {"source": "okx",         "symbol": "SOL-USDT"},
+      {"source": "coinbase",    "symbol": "SOL-USD"},
+      {"source": "hyperliquid", "symbol": "SOL"}
+    ]},
+    "HYPE": {"candles": [
+      {"source": "hyperliquid", "symbol": "HYPE"}
+    ]},
+    "XAUT": {"candles": [
+      {"source": "bitfinex",    "symbol": "tXAUT:USD"}
+    ]},
+    "BNB": {"candles": [
+      {"source": "okx",         "symbol": "BNB-USDT"}
+    ]},
+    "LTC": {"candles": [
+      {"source": "okx",         "symbol": "LTC-USDT"},
+      {"source": "kraken",      "symbol": "LTCUSD"},
+      {"source": "coinbase",    "symbol": "LTC-USD"}
+    ]},
+    "XMR": {"candles": [
+      {"source": "okx",         "symbol": "XMR-USDT"},
+      {"source": "kraken",      "symbol": "XMRUSD"}
+    ]},
+    "ZEC": {"candles": [
+      {"source": "okx",         "symbol": "ZEC-USDT"},
+      {"source": "kraken",      "symbol": "ZECUSD"}
+    ]}
+  }
+}
