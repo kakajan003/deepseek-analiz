@@ -1,0 +1,14 @@
+{
+  "coins": ["BTC", "ETH", "SOL", "HYPE", "XAUT", "BNB", "LTC", "XMR", "ZEC"],
+  "horizons_minutes": [10, 30, 60, 120, 240],
+  "event_horizons_minutes": [10, 30, 60],
+  "payout_pct": 82,
+  "promotion": {
+    "min_signals": 100,
+    "min_edge_above_breakeven_pp": 3.0,
+    "min_blocks_stable": 3,
+    "shadow_days": 7
+  },
+  "retention_days": 120,
+  "timeframes": ["5m", "1h"]
+}
