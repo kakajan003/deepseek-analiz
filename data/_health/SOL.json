@@ -1,16 +1,16 @@
 {
   "candles:okx": {
     "ok": false,
-    "last_ok": "2026-12-22T16:15:07.906842+00:00",
-    "last_attempt": "2026-12-22T16:15:08.046697+00:00",
+    "last_ok": "2026-12-22T21:32:49.035889+00:00",
+    "last_attempt": "2026-12-22T21:32:49.164373+00:00",
     "last_error": "Parameter bar error",
     "success_streak": 0
   },
   "candles:coinbase": {
     "ok": true,
-    "last_ok": "2026-12-22T16:15:08.239589+00:00",
-    "last_attempt": "2026-12-22T16:15:08.239589+00:00",
+    "last_ok": "2026-12-22T21:32:49.218497+00:00",
+    "last_attempt": "2026-12-22T21:32:49.218497+00:00",
     "last_error": null,
-    "success_streak": 6
+    "success_streak": 7
   }
 }
