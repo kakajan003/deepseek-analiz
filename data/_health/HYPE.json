@@ -1,9 +1,9 @@
 {
   "candles:hyperliquid": {
     "ok": true,
-    "last_ok": "2026-12-24T14:55:49.675861+00:00",
-    "last_attempt": "2026-12-24T14:55:49.675861+00:00",
+    "last_ok": "2026-12-24T20:28:44.005281+00:00",
+    "last_attempt": "2026-12-24T20:28:44.005281+00:00",
     "last_error": null,
-    "success_streak": 28
+    "success_streak": 30
   }
 }
