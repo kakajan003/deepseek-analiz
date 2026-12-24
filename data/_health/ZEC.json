@@ -1,16 +1,16 @@
 {
   "candles:okx": {
     "ok": false,
-    "last_ok": "2026-12-24T07:15:57.267041+00:00",
-    "last_attempt": "2026-12-24T07:15:57.394487+00:00",
+    "last_ok": "2026-12-24T14:55:53.119241+00:00",
+    "last_attempt": "2026-12-24T14:55:53.302337+00:00",
     "last_error": "Parameter bar error",
     "success_streak": 0
   },
   "candles:kraken": {
     "ok": true,
-    "last_ok": "2026-12-24T07:15:57.640765+00:00",
-    "last_attempt": "2026-12-24T07:15:57.640765+00:00",
+    "last_ok": "2026-12-24T14:55:53.428717+00:00",
+    "last_attempt": "2026-12-24T14:55:53.428717+00:00",
     "last_error": null,
-    "success_streak": 13
+    "success_streak": 14
   }
 }
