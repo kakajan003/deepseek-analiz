@@ -1,9 +1,9 @@
 {
   "candles:bitfinex": {
     "ok": true,
-    "last_ok": "2026-12-25T20:05:12.399548+00:00",
-    "last_attempt": "2026-12-25T20:05:12.399548+00:00",
+    "last_ok": "2026-12-25T23:54:22.675308+00:00",
+    "last_attempt": "2026-12-25T23:54:22.675308+00:00",
     "last_error": null,
-    "success_streak": 38
+    "success_streak": 40
   }
 }
