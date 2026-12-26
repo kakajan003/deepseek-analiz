@@ -1,8 +1,8 @@
 {
   "candles:okx": {
     "ok": false,
-    "last_ok": "2026-12-26T04:24:34.921006+00:00",
-    "last_attempt": "2026-12-26T04:24:35.052273+00:00",
+    "last_ok": "2026-12-26T11:12:48.613913+00:00",
+    "last_attempt": "2026-12-26T11:12:48.804565+00:00",
     "last_error": "Parameter bar error",
     "success_streak": 0
   }
