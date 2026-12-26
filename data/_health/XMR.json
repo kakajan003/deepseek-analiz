@@ -2,15 +2,15 @@
   "candles:okx": {
     "ok": false,
     "last_ok": null,
-    "last_attempt": "2026-12-26T16:52:14.576665+00:00",
+    "last_attempt": "2026-12-26T20:34:28.167511+00:00",
     "last_error": "Parameter bar error",
     "success_streak": 0
   },
   "candles:kraken": {
     "ok": true,
-    "last_ok": "2026-12-26T16:52:14.729484+00:00",
-    "last_attempt": "2026-12-26T16:52:14.729484+00:00",
+    "last_ok": "2026-12-26T20:34:28.317889+00:00",
+    "last_attempt": "2026-12-26T20:34:28.317889+00:00",
     "last_error": null,
-    "success_streak": 46
+    "success_streak": 48
   }
 }
